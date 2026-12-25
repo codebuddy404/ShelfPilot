@@ -1,5 +1,27 @@
 {
   "extends": "@react-native/typescript-config",
-  "include": ["**/*.ts", "**/*.tsx"],
-  "exclude": ["**/node_modules", "**/Pods"]
+  "exclude": ["**/node_modules", "**/Pods"],
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "jsx": "react-native",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "lib": [
+      "es2020"
+    ],
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "App.tsx",
+    "src",
+    "scripts",
+    "**/*.ts",
+     "**/*.tsx"
+  ]
 }
